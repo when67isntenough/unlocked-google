@@ -39,3 +39,7 @@ https://for-hno0xza19-when67isntenoughs-projects.vercel.app
 https://andrewdavidsonphotography.com/
 https://refract.best
 https://unpkg.com/thecheesiumrunner@3.1.1/index.svg
+https://toustream.xyz
+https://proxyfox.codedbyzach.com/proxyfox.html 
+https://nocturne.rip/ 
+https://dylanclient.site
