@@ -43,3 +43,4 @@ https://proxyfox.codedbyzach.com/proxyfox.html
 https://nocturne.rip/ 
 https://dylanclient.site
 https://unpkg.com/thecheesiumrunner@3.1.1/index.svg (request from ajtabjs)
+https://cdn.jsdelivr.net/gh/skidding-code/dylanclient-jsdelivr@main/index.svg (dylanclient)
