@@ -46,3 +46,4 @@ https://unpkg.com/thecheesiumrunner@3.1.1/index.svg (request from ajtabjs)
 https://cdn.jsdelivr.net/gh/skidding-code/dylanclient-jsdelivr@main/index.svg (dylanclient)
 https://stelight.games
 https://eaglercraft.com
+https://cronus.dutchducksdevelopment.workers.dev (Minecraft bedrock edition)
